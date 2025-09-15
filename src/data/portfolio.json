@@ -1,0 +1,92 @@
+{
+  "personalInfo": {
+    "name": "Rahmat Syifana Jaelani",
+    "linkedin": "linkedin.com/in/rahmatsyifana12/",
+    "github": "github.com/rahmatsyifana12"
+  },
+  "education": {
+    "institution": "Bina Nusantara University",
+    "degree": "Bachelor Degree, Computer Science",
+    "gpa": "3.91/4.00",
+    "period": "September, 2020 - July, 2024"
+  },
+  "technicalSkills": {
+    "programmingLanguages": ["Golang", "TypeScript", "JavaScript", "PHP", "Python", "Java", "C", "C++"],
+    "technologies": ["AWS", "NSQ", "RabbitMQ", "New Relic", "LLM", "Langchain"],
+    "tools": ["VsCode", "Vim", "IntelliJ", "Git", "Github", "Bitbucket", "Jira", "Postman", "DBeaver", "Grafana", "Figma"],
+    "others": ["Data Structure", "OOP", "SOLID", "TDD", "Unit Testing", "EDA", "Writing Documentation", "Clean Architecture"],
+    "databases": ["MySQL", "PostgreSQL", "MongoDB", "Redis", "ElasticSearch", "Microsoft SQL Server"],
+    "frameworks": ["Echo", "Node.js", "Express.js", "Nest.js", "Laravel", "Phalcon", "SpringBoot", "Flask", "React.js"]
+  },
+  "workExperience": [
+    {
+      "id": 1,
+      "title": "Backend Developer",
+      "company": "ruparupa (Kawan Lama Group)",
+      "period": "February, 2024 - now",
+      "type": "Full-time",
+      "achievements": [
+        "Mainly work on Traffic & Growth-Hack Marketing projects, focusing on ruparupa digital stamps, affiliate program, flash sale event, mission-based feature, customer engagement, and messaging platform.",
+        "Surpassed the Marketing Tribe's 2024 KPIs by achieving 104%, delivering projects on schedule, meeting user expectations, and ensuring high-quality outcomes.",
+        "Optimized a high-load batch service, cutting service latency by 98.77% from an average of 3 minutes to 5 seconds, reducing operational costs significantly.",
+        "Built a Flash Sale Scheduler system, cutting setup time by 90%.",
+        "Designed and implemented an event-driven service using AWS SNS, SQS, and Lambda to streamline event handling and improve system responsiveness.",
+        "Pioneered the implementation of unit testing in the marketing service, increasing test coverage from 0% to 50%."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Backend Developer Intern",
+      "company": "ruparupa (Kawan Lama Group)",
+      "period": "February, 2023 - February, 2024",
+      "type": "Internship",
+      "achievements": [
+        "Executed a seamless migration from a third-party messaging provider to a new messaging platform for ruparupa's messaging service.",
+        "Developed a feature to show available vouchers on each product page.",
+        "Delivered 80+ improvements and hotfixes tickets."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Backend Engineer Intern",
+      "company": "Sagara Technology",
+      "period": "July, 2022 - October, 2022",
+      "type": "Internship",
+      "achievements": [
+        "Developed company's job portal by designing database schemas, implementing features, testing, and debugging."
+      ]
+    }
+  ],
+  "projectExperience": [
+    {
+      "id": 1,
+      "title": "Aditi Psychological Center",
+      "url": "https://www.aditipsychocenter.com/",
+      "period": "December, 2023 - March, 2024",
+      "description": "Designed, developed, and maintained database and backend services of an online counseling service consists of booking system and payment order using Golang and PostgreSQL.",
+      "achievements": [
+        "Integrated backend service with payment gateway."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Koperasi Syariah bmt itQan",
+      "url": "https://bmtitqan.com/",
+      "period": "May, 2023 - September, 2023",
+      "description": "Designed, developed, and maintained database and backend services of a dynamic company profile consists of users, articles, news, and galeries using Node.js, Express.js, TypeScript and MySQL.",
+      "achievements": []
+    }
+  ],
+  "honorsAndAwards": [
+    {
+      "id": 1,
+      "title": "[International] Finalist of ICPC Asia Jakarta Regional Contest 2021",
+      "description": "ICPC Asia Jakarta Regional Contest 2021 is a competitive programming competition issued by International Collegiate Programming Contest which was attended by 62 teams from various universities in the Asia Pacific region."
+    },
+    {
+      "id": 2,
+      "title": "[International] 2nd Place WINACTION Application using Google Technology Category Competition",
+      "description": "Achieved the 2nd place which was attended by up to 10 teams from various universities in South East Asia."
+    }
+  ]
+}
